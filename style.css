@@ -1,0 +1,447 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* BODY */
+
+body {
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #29215c,
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #07091c,
+            #10142f,
+            #17133b
+        );
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 100%;
+    max-width: 850px;
+}
+
+
+/* HEADING */
+
+h1 {
+    text-align: center;
+
+    font-size: 42px;
+
+    margin-bottom: 8px;
+
+    color: #ffffff;
+
+    letter-spacing: 1px;
+}
+
+
+.subtitle {
+    text-align: center;
+
+    color: #aeb3d8;
+
+    font-size: 15px;
+
+    margin-bottom: 30px;
+}
+
+
+/* MAIN STOPWATCH CARD */
+
+.stopwatch-box {
+
+    background: rgba(20, 24, 55, 0.95);
+
+    border: 1px solid rgba(139, 108, 255, 0.25);
+
+    border-radius: 20px;
+
+    padding: 35px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.5);
+
+}
+
+
+/* TIMER DISPLAY */
+
+.display {
+
+    background:
+        linear-gradient(
+            135deg,
+            #171b40,
+            #222652
+        );
+
+    border: 1px solid rgba(139, 108, 255, 0.2);
+
+    border-radius: 14px;
+
+    padding: 35px 15px;
+
+    text-align: center;
+
+    font-size: 60px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    color: white;
+
+    margin-bottom: 28px;
+
+    box-shadow:
+        inset 0 0 30px rgba(0, 0, 0, 0.2);
+}
+
+
+/* MILLISECONDS */
+
+.display span {
+
+    color: #8d6cff;
+
+}
+
+
+/* BUTTON CONTAINER */
+
+.buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+
+}
+
+
+/* ALL BUTTONS */
+
+button {
+
+    border: none;
+
+    border-radius: 8px;
+
+    padding: 12px 24px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+
+}
+
+
+/* START BUTTON */
+
+.start {
+
+    background: #6848e8;
+
+}
+
+
+.start:hover {
+
+    background: #8266ff;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* PAUSE BUTTON */
+
+.pause {
+
+    background: #343958;
+
+}
+
+
+.pause:hover {
+
+    background: #464c70;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* LAP BUTTON */
+
+.lap {
+
+    background: #087d6d;
+
+}
+
+
+.lap:hover {
+
+    background: #0b9d8a;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* RESET BUTTON */
+
+.reset {
+
+    background: #8a3154;
+
+}
+
+
+.reset:hover {
+
+    background: #a93d67;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* LAP SECTION */
+
+.laps {
+
+    margin-top: 35px;
+
+}
+
+
+/* LAP HEADING */
+
+.lap-heading {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+}
+
+
+.lap-heading h2 {
+
+    font-size: 20px;
+
+    color: white;
+
+}
+
+
+#lapCount {
+
+    background: #24294d;
+
+    color: #aaaed0;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+}
+
+
+/* LAP ITEM */
+
+.lap-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: #191d43;
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+
+    padding: 14px 18px;
+
+    margin-bottom: 8px;
+
+    border-radius: 8px;
+
+    color: #cdd0e7;
+
+    transition: 0.2s;
+}
+
+
+.lap-item:hover {
+
+    background: #222750;
+
+}
+
+
+/* LAP NUMBER */
+
+.lap-number {
+
+    color: #8d6cff;
+
+    font-weight: bold;
+
+}
+
+
+/* LAP TIME */
+
+.lap-time {
+
+    color: #ffffff;
+
+    font-family: monospace;
+
+}
+
+
+/* EMPTY MESSAGE */
+
+.empty {
+
+    text-align: center;
+
+    color: #73799e;
+
+    padding: 20px;
+
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    body {
+
+        padding: 20px 10px;
+
+    }
+
+
+    h1 {
+
+        font-size: 32px;
+
+    }
+
+
+    .subtitle {
+
+        font-size: 13px;
+
+        line-height: 1.5;
+
+    }
+
+
+    .stopwatch-box {
+
+        padding: 20px;
+
+    }
+
+
+    .display {
+
+        font-size: 38px;
+
+        padding: 25px 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+
+    .buttons {
+
+        gap: 8px;
+
+    }
+
+
+    button {
+
+        padding: 10px 14px;
+
+        font-size: 13px;
+
+    }
+
+
+    .lap-item {
+
+        font-size: 13px;
+
+        padding: 12px;
+
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .display {
+
+        font-size: 32px;
+
+    }
+
+
+    button {
+
+        width: 46%;
+
+    }
+
+}
